@@ -1,0 +1,7 @@
+{
+  "name": "AI Smart Gallery",
+  "description": "A mobile-first smart gallery that automatically classifies photos using Gemini and organizes them by time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
